@@ -1,5 +1,10 @@
 # freeloader
 
+[![build](https://github.com/1977-code/freeloader/actions/workflows/build.yml/badge.svg)](https://github.com/1977-code/freeloader/actions/workflows/build.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen.svg)
+![Claude Code](https://img.shields.io/badge/for-Claude%20Code-d97757.svg)
+
 **Stop paying Opus prices for grunt work.**
 
 freeloader gives Claude Code one extra tool: the ability to shove boring, high-volume jobs onto
