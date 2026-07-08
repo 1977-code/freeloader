@@ -1,0 +1,21 @@
+{
+  "name": "freeloader-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that delegates cheap subtasks to a free local LLM router (freellmapi) for Claude Code",
+  "type": "module",
+  "bin": {
+    "freeloader-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5"
+  }
+}

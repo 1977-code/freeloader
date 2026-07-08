@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Template for the optional weekly self-tuning job (see docs/auto-improve.md).
+     Replace __FREELOADER__ with your freeloader checkout path, then install to
+     ~/Library/LaunchAgents/com.freeloader.autoupdate.plist -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.freeloader.autoupdate</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>__FREELOADER__/auto-improve.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key>
+    <integer>1</integer>
+    <key>Hour</key>
+    <integer>11</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>StandardOutPath</key>
+  <string>/tmp/freeloader-autoupdate.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/freeloader-autoupdate.err.log</string>
+</dict>
+</plist>

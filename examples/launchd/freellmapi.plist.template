@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Template. Replace __NODE__ and __FREELLMAPI__ (see docs/autostart.md), then install to
+     ~/Library/LaunchAgents/com.freeloader.freellmapi.plist -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.freeloader.freellmapi</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__NODE__</string>
+    <string>__FREELLMAPI__/server/dist/index.js</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__FREELLMAPI__</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>HOST</key>
+    <string>127.0.0.1</string>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>StandardOutPath</key>
+  <string>/tmp/freellmapi.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/freellmapi.err.log</string>
+</dict>
+</plist>
